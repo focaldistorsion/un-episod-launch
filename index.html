@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="ro">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'none'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; base-uri 'none'; form-action 'none';"
+    />
+    <meta name="theme-color" content="#0A0A0C" />
+    <meta name="color-scheme" content="dark" />
+    <title>un episod. — Povești de viață în format modern.</title>
+    <meta
+      name="description"
+      content="Povești de viață în format de streaming. Pregătim proiecția — revenim imediat."
+    />
+    <link rel="canonical" href="https://unepisod.ro/" />
+    <link rel="icon" type="image/svg+xml" href="/icon.svg" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+
+    <meta property="og:site_name" content="un episod." />
+    <meta property="og:locale" content="ro_RO" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://unepisod.ro/" />
+    <meta property="og:title" content="un episod. — Povești de viață în format modern." />
+    <meta
+      property="og:description"
+      content="Primul episod începe în curând."
+    />
+    <meta property="og:image" content="https://unepisod.ro/og-image.jpg" />
+    <meta property="og:image:width" content="1280" />
+    <meta property="og:image:height" content="720" />
+    <meta property="og:image:alt" content="un episod. — Sală de cinema în așteptarea proiecției" />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="un episod. — Povești de viață în format modern." />
+    <meta
+      name="twitter:description"
+      content="Primul episod începe în curând."
+    />
+    <meta name="twitter:image" content="https://unepisod.ro/og-image.jpg" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <main class="auditorium" aria-label="Sală de cinema un episod.">
+      <!-- Interactive velvet cinema curtain -->
+      <canvas id="curtain-canvas" class="curtain-canvas" aria-hidden="true"></canvas>
+
+      <!-- Atmospheric theater layers -->
+      <div class="projector-beam" aria-hidden="true"></div>
+      <div class="screen-ambient-glow" aria-hidden="true"></div>
+      <div class="curtain-vignette" aria-hidden="true"></div>
+      <div class="film-grain" aria-hidden="true"></div>
+
+      <!-- Centerpiece cinema screen -->
+      <section class="stage">
+        <div class="cinema-screen">
+          <div class="screen-scan" aria-hidden="true"></div>
+
+          <div class="screen-content">
+            <div class="cue-pill">
+              <span class="cue-dot" aria-hidden="true"></span>
+              <span>SALA 01 · PREGĂTIRE PROIECȚIE</span>
+            </div>
+
+            <div class="brand-mark" aria-label="un episod.">
+              <span>un episod</span><span class="brand-dot" aria-hidden="true"></span>
+            </div>
+
+            <h1 class="headline">Povești de viață în format modern.</h1>
+
+            <p class="subtitle">
+              Primul episod începe în curând.
+            </p>
+          </div>
+        </div>
+      </section>
+    </main>
+    <script src="/curtain.js" defer></script>
+  </body>
+</html>

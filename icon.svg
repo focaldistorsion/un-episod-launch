@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect width="512" height="512" rx="96" fill="#0A0A0C"/>
+  <text
+    x="228"
+    y="302"
+    text-anchor="middle"
+    fill="#F5F5F7"
+    font-family="-apple-system, BlinkMacSystemFont, 'Plus Jakarta Sans', 'Segoe UI', sans-serif"
+    font-size="184"
+    font-weight="600"
+    letter-spacing="-6"
+  >un</text>
+  <circle cx="372" cy="285" r="24" fill="#C85A4A"/>
+</svg>
